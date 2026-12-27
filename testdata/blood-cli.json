@@ -1,0 +1,2164 @@
+[
+ {
+  "args": [
+   "person",
+   "--seed",
+   "42"
+  ],
+  "stdout": "first_name: Anna\nlast_name: Collins\nfull_name: Anna Collins\nemail: anna.collins@example.com\nphone: (250) 555-0162\nstreet: 9083 Union Ave\ncity: Rockwood\nstate: NV\npostal_code: 43699\nbirth_date: 1962-01-11\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "42",
+   "--count",
+   "5",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name,last_name,full_name,email,phone,street,city,state,postal_code,birth_date\nAnna,Collins,Anna Collins,anna.collins@example.com,(250) 555-0162,9083 Union Ave,Rockwood,NV,43699,1962-01-11\nViolet,Mitchell,Violet Mitchell,violet_mitchell16@example.net,(808) 555-0172,4352 Laurel Ave,Golddale,OR,84292,1961-05-22\nHannah,Bennett,Hannah Bennett,hannah_bennett5@example.org,(925) 555-0183,2748 Walnut Ln,Pinefield,MN,74545,1976-11-11\nLucy,Baker,Lucy Baker,lucy.baker578@example.com,(535) 555-0189,6288 Magnolia Pl,Rockton,IL,06805,1951-02-11\nDmitri,Peterson,Dmitri Peterson,dpeterson@example.com,(978) 555-0122,5800 Elm Rd,Stonehurst,KS,99588,1980-03-18\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "malik.williams@example.com\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "demo",
+   "--json"
+  ],
+  "stdout": "{\"email\": \"malik.williams@example.com\"}\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "7",
+   "--from",
+   "2020-01-01",
+   "--to",
+   "2026-12-31"
+  ],
+  "stdout": "2022-07-29\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "42",
+   "--json"
+  ],
+  "stdout": "{\"first_name\": \"Anna\", \"last_name\": \"Collins\", \"full_name\": \"Anna Collins\", \"email\": \"anna.collins@example.com\", \"phone\": \"(250) 555-0162\", \"street\": \"9083 Union Ave\", \"city\": \"Rockwood\", \"state\": \"NV\", \"postal_code\": \"43699\", \"birth_date\": \"1962-01-11\"}\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "2",
+   "--count",
+   "4",
+   "--format",
+   "csv"
+  ],
+  "stdout": "company\nFern Ventures\nPine Software Co.\n\"Perez, Flores & Miller\"\nRidge Tools\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "42"
+  ],
+  "stdout": "first_name: Anna\nlast_name: Collins\nfull_name: Anna Collins\nemail: anna.collins@example.com\nphone: (250) 555-0162\nstreet: 9083 Union Ave\ncity: Rockwood\nstate: NV\npostal_code: 43699\nbirth_date: 1962-01-11\n\nfirst_name: Violet\nlast_name: Mitchell\nfull_name: Violet Mitchell\nemail: violet_mitchell16@example.net\nphone: (808) 555-0172\nstreet: 4352 Laurel Ave\ncity: Golddale\nstate: OR\npostal_code: 84292\nbirth_date: 1961-05-22\n\nfirst_name: Hannah\nlast_name: Bennett\nfull_name: Hannah Bennett\nemail: hannah_bennett5@example.org\nphone: (925) 555-0183\nstreet: 2748 Walnut Ln\ncity: Pinefield\nstate: MN\npostal_code: 74545\nbirth_date: 1976-11-11\n\nfirst_name: Lucy\nlast_name: Baker\nfull_name: Lucy Baker\nemail: lucy.baker578@example.com\nphone: (535) 555-0189\nstreet: 6288 Magnolia Pl\ncity: Rockton\nstate: IL\npostal_code: 06805\nbirth_date: 1951-02-11\n\nfirst_name: Dmitri\nlast_name: Peterson\nfull_name: Dmitri Peterson\nemail: dpeterson@example.com\nphone: (978) 555-0122\nstreet: 5800 Elm Rd\ncity: Stonehurst\nstate: KS\npostal_code: 99588\nbirth_date: 1980-03-18\n\nfirst_name: Ethan\nlast_name: Wilson\nfull_name: Ethan Wilson\nemail: ethan.wilson162@example.com\nphone: (324) 555-0175\nstreet: 7871 Railroad Ln\ncity: Pineford\nstate: FL\npostal_code: 35725\nbirth_date: 1952-03-05\n\nfirst_name: Hana\nlast_name: Lewis\nfull_name: Hana Lewis\nemail: hana.lewis981@example.com\nphone: (216) 555-0166\nstreet: 5807 Hickory Ln\ncity: Sunmont\nstate: GA\npostal_code: 92398\nbirth_date: 1994-02-07\n\nfirst_name: Isabel\nlast_name: Evans\nfull_name: Isabel Evans\nemail: ievans@example.com\nphone: (384) 555-0127\nstreet: 5424 Walnut Ct\ncity: Pineview\nstate: IN\npostal_code: 64948\nbirth_date: 1958-05-23\n\nfirst_name: Olivia\nlast_name: Young\nfull_name: Olivia Young\nemail: oyoung@example.com\nphone: (478) 555-0198\nstreet: 8784 Liberty Cir\ncity: Redport\nstate: NY\npostal_code: 31025\nbirth_date: 1962-11-07\n\nfirst_name: Christopher\nlast_name: Foster\nfull_name: Christopher Foster\nemail: christopher_foster13@example.net\nphone: (438) 555-0158\nstreet: 4328 Elm Ct\ncity: Millmont\nstate: IL\npostal_code: 23706\nbirth_date: 1953-07-12\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "demo",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Malik\", \"last_name\": \"Williams\", \"full_name\": \"Malik Williams\", \"email\": \"malik.williams@example.com\", \"phone\": \"(608) 555-0169\", \"street\": \"7827 Elm St\", \"city\": \"Fairport\", \"state\": \"NV\", \"postal_code\": \"91796\", \"birth_date\": \"1985-09-27\"},\n  {\"first_name\": \"Alicia\", \"last_name\": \"Stewart\", \"full_name\": \"Alicia Stewart\", \"email\": \"alicia.stewart81@example.com\", \"phone\": \"(248) 555-0137\", \"street\": \"1244 Juniper Way\", \"city\": \"Elmport\", \"state\": \"GA\", \"postal_code\": \"64340\", \"birth_date\": \"1971-02-04\"},\n  {\"first_name\": \"Eleanor\", \"last_name\": \"Evans\", \"full_name\": \"Eleanor Evans\", \"email\": \"eevans@example.org\", \"phone\": \"(528) 555-0100\", \"street\": \"2523 Highland Cir\", \"city\": \"Roseford\", \"state\": \"PA\", \"postal_code\": \"83593\", \"birth_date\": \"1985-11-30\"},\n  {\"first_name\": \"Benjamin\", \"last_name\": \"Turner\", \"full_name\": \"Benjamin Turner\", \"email\": \"benjamin.turner132@example.net\", \"phone\": \"(681) 555-0194\", \"street\": \"147 Park Way\", \"city\": \"Granitemont\", \"state\": \"NY\", \"postal_code\": \"75997\", \"birth_date\": \"1977-12-30\"},\n  {\"first_name\": \"Victor\", \"last_name\": \"Gomez\", \"full_name\": \"Victor Gomez\", \"email\": \"victor.gomez@example.org\", \"phone\": \"(478) 555-0170\", \"street\": \"4510 Magnolia Cir\", \"city\": \"Oakridge\", \"state\": \"MN\", \"postal_code\": \"62828\", \"birth_date\": \"1967-09-30\"},\n  {\"first_name\": \"Ivy\", \"last_name\": \"Cooper\", \"full_name\": \"Ivy Cooper\", \"email\": \"ivy.cooper@example.org\", \"phone\": \"(581) 555-0194\", \"street\": \"8814 Hill Dr\", \"city\": \"Eagleridge\", \"state\": \"CO\", \"postal_code\": \"66669\", \"birth_date\": \"1981-06-04\"},\n  {\"first_name\": \"Eric\", \"last_name\": \"Hernandez\", \"full_name\": \"Eric Hernandez\", \"email\": \"eric.hernandez@example.net\", \"phone\": \"(207) 555-0159\", \"street\": \"5327 Sparrow Pkwy\", \"city\": \"Mapleford\", \"state\": \"ID\", \"postal_code\": \"63144\", \"birth_date\": \"2004-02-20\"},\n  {\"first_name\": \"Jordan\", \"last_name\": \"Jenkins\", \"full_name\": \"Jordan Jenkins\", \"email\": \"jjenkins@example.org\", \"phone\": \"(722) 555-0180\", \"street\": \"2562 Garden Ct\", \"city\": \"Millhaven\", \"state\": \"OH\", \"postal_code\": \"94017\", \"birth_date\": \"1982-12-20\"},\n  {\"first_name\": \"Deborah\", \"last_name\": \"Kelly\", \"full_name\": \"Deborah Kelly\", \"email\": \"deborah.kelly725@example.com\", \"phone\": \"(434) 555-0173\", \"street\": \"8047 Summit Pkwy\", \"city\": \"Clearwood\", \"state\": \"HI\", \"postal_code\": \"52127\", \"birth_date\": \"1988-06-28\"},\n  {\"first_name\": \"Omar\", \"last_name\": \"Allen\", \"full_name\": \"Omar Allen\", \"email\": \"omar.allen896@example.org\", \"phone\": \"(524) 555-0161\", \"street\": \"7322 Church Pkwy\", \"city\": \"Silverwood\", \"state\": \"MA\", \"postal_code\": \"78799\", \"birth_date\": \"1984-04-11\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--count",
+   "25",
+   "--from",
+   "1999-01-01",
+   "--to",
+   "1999-01-31",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name,last_name,full_name,email,phone,street,city,state,postal_code,birth_date\nIan,Smith,Ian Smith,ian.smith@example.org,(547) 555-0190,4821 Union Cir,Elmport,DE,07934,1999-01-08\nAva,Cooper,Ava Cooper,acooper@example.com,(492) 555-0184,6730 North Ct,Glenport,PA,72681,1999-01-10\nYusuf,Nelson,Yusuf Nelson,yusuf_nelson79@example.org,(689) 555-0167,1382 Sunrise Ter,Millport,AL,67593,1999-01-24\nAria,Patel,Aria Patel,aria_patel91@example.org,(745) 555-0114,2811 Hawthorn Blvd,Sunhaven,IN,93160,1999-01-16\nAlice,Gomez,Alice Gomez,alice.gomez@example.com,(869) 555-0175,4050 Aspen Pkwy,Elmvale,NM,68391,1999-01-15\nDeborah,Cruz,Deborah Cruz,deborah.cruz469@example.org,(351) 555-0193,1468 Meadow Ln,Cleardale,WA,26830,1999-01-08\nAlice,Stewart,Alice Stewart,alice_stewart7@example.com,(893) 555-0175,4045 Cedar Cir,Fairhaven,NC,98889,1999-01-25\nRuby,Roberts,Ruby Roberts,ruby.roberts@example.org,(778) 555-0143,60 Market St,Golddale,HI,25427,1999-01-12\nGabriel,Collins,Gabriel Collins,gabriel.collins749@example.org,(382) 555-0197,438 Front Pl,Goldport,ME,27575,1999-01-05\nBrandon,Walker,Brandon Walker,brandon.walker@example.net,(474) 555-0193,507 Maple Dr,Hazelbrook,IA,08306,1999-01-24\nJavier,Sullivan,Javier Sullivan,javier.sullivan@example.org,(586) 555-0155,4198 Lincoln St,Pinewood,AR,66494,1999-01-13\nGrace,Jones,Grace Jones,grace.jones@example.org,(393) 555-0174,4669 Brook Blvd,Greenton,RI,40168,1999-01-17\nNaomi,Martinez,Naomi Martinez,naomi.martinez@example.org,(299) 555-0125,4926 Front Ct,Granitefield,TX,62257,1999-01-05\nLaura,Edwards,Laura Edwards,laura.edwards@example.net,(681) 555-0154,7090 Heron Pkwy,Oakbrook,MO,72799,1999-01-09\nIsaac,Garcia,Isaac Garcia,isaac_garcia77@example.org,(273) 555-0181,1343 Meadow Ave,Goldvale,TX,63371,1999-01-31\nKai,Lopez,Kai Lopez,klopez@example.net,(205) 555-0168,8946 South Blvd,Deerhaven,IA,66930,1999-01-26\nIsabel,Roberts,Isabel Roberts,isabel.roberts@example.org,(843) 555-0185,7960 Hill Cir,Ashbrook,OR,18130,1999-01-20\nOwen,Wilson,Owen Wilson,owilson@example.org,(428) 555-0106,6727 Quarry Ln,Fernville,AZ,58722,1999-01-01\nMichael,Richardson,Michael Richardson,michael_richardson13@example.net,(322) 555-0193,1495 Maple Way,Westhaven,DC,05776,1999-01-10\nJulia,Stewart,Julia Stewart,julia.stewart367@example.com,(271) 555-0186,2563 Highland Dr,Wolfhill,WI,70254,1999-01-07\nKevin,Perez,Kevin Perez,kevin.perez@example.net,(283) 555-0189,3546 Robin Way,Deerhill,NM,55788,1999-01-23\nPaul,Hernandez,Paul Hernandez,paul_hernandez35@example.net,(969) 555-0199,4796 Railroad Rd,Hazelton,WI,12732,1999-01-17\nIan,Morales,Ian Morales,ian_morales75@example.org,(793) 555-0131,6279 Garden Blvd,Glenvale,SC,89580,1999-01-15\nNora,Silva,Nora Silva,nora.silva832@example.net,(701) 555-0138,968 Pine Ter,Greenford,KY,27053,1999-01-10\nRafael,Castillo,Rafael Castillo,rafael.castillo840@example.com,(562) 555-0184,8285 Lake Way,Fernhill,NH,29743,1999-01-06\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "7",
+   "--count",
+   "20",
+   "--from",
+   "2024-12-30",
+   "--to",
+   "2025-01-01"
+  ],
+  "stdout": "2024-12-30\n2024-12-30\n2024-12-30\n2024-12-30\n2024-12-31\n2024-12-30\n2024-12-31\n2024-12-30\n2025-01-01\n2025-01-01\n2024-12-31\n2024-12-31\n2024-12-30\n2024-12-31\n2024-12-30\n2024-12-30\n2024-12-31\n2025-01-01\n2025-01-01\n2024-12-31\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "x",
+   "--count",
+   "10",
+   "--from",
+   "0001-01-01",
+   "--to",
+   "9999-12-31",
+   "--json"
+  ],
+  "stdout": "[\n  {\"date\": \"1201-01-18\"},\n  {\"date\": \"0109-09-16\"},\n  {\"date\": \"9972-04-22\"},\n  {\"date\": \"3456-07-25\"},\n  {\"date\": \"2425-09-27\"},\n  {\"date\": \"0717-02-08\"},\n  {\"date\": \"6311-10-06\"},\n  {\"date\": \"4416-09-27\"},\n  {\"date\": \"9620-11-10\"},\n  {\"date\": \"5118-01-25\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--count",
+   "0"
+  ],
+  "stdout": "",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--count",
+   "0",
+   "--json"
+  ],
+  "stdout": "[]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--count",
+   "0",
+   "--format",
+   "csv"
+  ],
+  "stdout": "",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--count",
+   "+007"
+  ],
+  "stdout": "Lakehaven\nCedarvale\nCopperridge\nIronvale\nWolfhurst\nMillhurst\nOakwood\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "18446744073709551615",
+   "--count",
+   "3"
+  ],
+  "stdout": "iscott@example.org\nalice.morgan@example.org\njack.brooks878@example.org\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "99999999999999999999",
+   "--count",
+   "3"
+  ],
+  "stdout": "jack.clark@example.org\nhenry_robinson47@example.com\nhana.khan992@example.net\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "-1"
+  ],
+  "stdout": "diana.edwards@example.net\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "emoji 🎉",
+   "--count",
+   "3"
+  ],
+  "stdout": "John Flores\nDiana Thomas\nSamuel Hayes\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed=a=b"
+  ],
+  "stdout": "omar_hill75@example.com\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "--seed",
+   "5",
+   "city",
+   "--count",
+   "3"
+  ],
+  "stdout": "Springmont\nLakehill\nRockhaven\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--json",
+   "--format=text"
+  ],
+  "stdout": "ian.smith@example.org\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--format",
+   "csv",
+   "--json"
+  ],
+  "stdout": "{\"email\": \"ian.smith@example.org\"}\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "--help"
+  ],
+  "stdout": "testdata: seeded fake test data (names, emails, addresses, phones, companies, dates)\n\nUsage: testdata <kind> [options]\n\nKinds:\n  person        one person record (name, email, phone, address, birth date)\n  people        several person records (default --count 10)\n  first-name    a given name\n  last-name     a family name\n  name          a given name and a family name\n  email         an email address at example.com, example.org or example.net\n  phone         a phone number in the fictional 555-0100 to 555-0199 range\n  street        a house number and street\n  city          a made-up city name\n  state         a US state code\n  postal-code   a five-digit ZIP-style code\n  address       a full US-style address\n  company       a made-up company name\n  date          a date between --from and --to\n\nOptions:\n  --seed <S>      integer or text seed (default 0); the same seed gives the same output\n  --count <N>     how many values or records, 0 to 100000\n  --format <F>    text (default), json, or csv\n  --json          same as --format json\n  --from <DATE>   earliest date, YYYY-MM-DD (date: 2000-01-01, birth dates: 1950-01-01)\n  --to <DATE>     latest date, YYYY-MM-DD (date: 2026-12-31, birth dates: 2005-12-31)\n  -h, --help      show this help\n  --version       show the version\n\nExit status: 0 on success, 2 on bad input.",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "help"
+  ],
+  "stdout": "testdata: seeded fake test data (names, emails, addresses, phones, companies, dates)\n\nUsage: testdata <kind> [options]\n\nKinds:\n  person        one person record (name, email, phone, address, birth date)\n  people        several person records (default --count 10)\n  first-name    a given name\n  last-name     a family name\n  name          a given name and a family name\n  email         an email address at example.com, example.org or example.net\n  phone         a phone number in the fictional 555-0100 to 555-0199 range\n  street        a house number and street\n  city          a made-up city name\n  state         a US state code\n  postal-code   a five-digit ZIP-style code\n  address       a full US-style address\n  company       a made-up company name\n  date          a date between --from and --to\n\nOptions:\n  --seed <S>      integer or text seed (default 0); the same seed gives the same output\n  --count <N>     how many values or records, 0 to 100000\n  --format <F>    text (default), json, or csv\n  --json          same as --format json\n  --from <DATE>   earliest date, YYYY-MM-DD (date: 2000-01-01, birth dates: 1950-01-01)\n  --to <DATE>     latest date, YYYY-MM-DD (date: 2026-12-31, birth dates: 2005-12-31)\n  -h, --help      show this help\n  --version       show the version\n\nExit status: 0 on success, 2 on bad input.",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "-h"
+  ],
+  "stdout": "testdata: seeded fake test data (names, emails, addresses, phones, companies, dates)\n\nUsage: testdata <kind> [options]\n\nKinds:\n  person        one person record (name, email, phone, address, birth date)\n  people        several person records (default --count 10)\n  first-name    a given name\n  last-name     a family name\n  name          a given name and a family name\n  email         an email address at example.com, example.org or example.net\n  phone         a phone number in the fictional 555-0100 to 555-0199 range\n  street        a house number and street\n  city          a made-up city name\n  state         a US state code\n  postal-code   a five-digit ZIP-style code\n  address       a full US-style address\n  company       a made-up company name\n  date          a date between --from and --to\n\nOptions:\n  --seed <S>      integer or text seed (default 0); the same seed gives the same output\n  --count <N>     how many values or records, 0 to 100000\n  --format <F>    text (default), json, or csv\n  --json          same as --format json\n  --from <DATE>   earliest date, YYYY-MM-DD (date: 2000-01-01, birth dates: 1950-01-01)\n  --to <DATE>     latest date, YYYY-MM-DD (date: 2026-12-31, birth dates: 2005-12-31)\n  -h, --help      show this help\n  --version       show the version\n\nExit status: 0 on success, 2 on bad input.",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "--help"
+  ],
+  "stdout": "testdata: seeded fake test data (names, emails, addresses, phones, companies, dates)\n\nUsage: testdata <kind> [options]\n\nKinds:\n  person        one person record (name, email, phone, address, birth date)\n  people        several person records (default --count 10)\n  first-name    a given name\n  last-name     a family name\n  name          a given name and a family name\n  email         an email address at example.com, example.org or example.net\n  phone         a phone number in the fictional 555-0100 to 555-0199 range\n  street        a house number and street\n  city          a made-up city name\n  state         a US state code\n  postal-code   a five-digit ZIP-style code\n  address       a full US-style address\n  company       a made-up company name\n  date          a date between --from and --to\n\nOptions:\n  --seed <S>      integer or text seed (default 0); the same seed gives the same output\n  --count <N>     how many values or records, 0 to 100000\n  --format <F>    text (default), json, or csv\n  --json          same as --format json\n  --from <DATE>   earliest date, YYYY-MM-DD (date: 2000-01-01, birth dates: 1950-01-01)\n  --to <DATE>     latest date, YYYY-MM-DD (date: 2026-12-31, birth dates: 2005-12-31)\n  -h, --help      show this help\n  --version       show the version\n\nExit status: 0 on success, 2 on bad input.",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "--version"
+  ],
+  "stdout": "testdata 0.1.0\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [],
+  "stdout": "",
+  "stderr": "testdata: missing kind\n\ntestdata: seeded fake test data (names, emails, addresses, phones, companies, dates)\n\nUsage: testdata <kind> [options]\n\nKinds:\n  person        one person record (name, email, phone, address, birth date)\n  people        several person records (default --count 10)\n  first-name    a given name\n  last-name     a family name\n  name          a given name and a family name\n  email         an email address at example.com, example.org or example.net\n  phone         a phone number in the fictional 555-0100 to 555-0199 range\n  street        a house number and street\n  city          a made-up city name\n  state         a US state code\n  postal-code   a five-digit ZIP-style code\n  address       a full US-style address\n  company       a made-up company name\n  date          a date between --from and --to\n\nOptions:\n  --seed <S>      integer or text seed (default 0); the same seed gives the same output\n  --count <N>     how many values or records, 0 to 100000\n  --format <F>    text (default), json, or csv\n  --json          same as --format json\n  --from <DATE>   earliest date, YYYY-MM-DD (date: 2000-01-01, birth dates: 1950-01-01)\n  --to <DATE>     latest date, YYYY-MM-DD (date: 2026-12-31, birth dates: 2005-12-31)\n  -h, --help      show this help\n  --version       show the version\n\nExit status: 0 on success, 2 on bad input.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   ""
+  ],
+  "stdout": "",
+  "stderr": "testdata: unknown kind ''\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "-"
+  ],
+  "stdout": "",
+  "stderr": "testdata: unknown option '-'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "--"
+  ],
+  "stdout": "",
+  "stderr": "testdata: unknown option '--'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "--=x"
+  ],
+  "stdout": "",
+  "stderr": "testdata: unknown option '--'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "robot"
+  ],
+  "stdout": "",
+  "stderr": "testdata: unknown kind 'robot'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "email",
+   "extra"
+  ],
+  "stdout": "",
+  "stderr": "testdata: unexpected argument 'extra'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "email",
+   "--colour"
+  ],
+  "stdout": "",
+  "stderr": "testdata: unknown option '--colour'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "email",
+   "--seed"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --seed needs a value\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "email",
+   "--seed="
+  ],
+  "stdout": "",
+  "stderr": "testdata: --seed must not be empty\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "people",
+   "--count",
+   "-3"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --count must be a whole number, got '-3'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "people",
+   "--count",
+   "ten"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --count must be a whole number, got 'ten'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "people",
+   "--count",
+   "+"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --count must be a whole number, got '+'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "people",
+   "--count",
+   "++5"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --count must be a whole number, got '++5'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "people",
+   "--count",
+   " 5"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --count must be a whole number, got ' 5'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "people",
+   "--count",
+   "18446744073709551616"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --count must be a whole number, got '18446744073709551616'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "people",
+   "--count",
+   "100001"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --count must be at most 100000\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "email",
+   "--format",
+   "xml"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --format must be text, json or csv, got 'xml'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "email",
+   "--format"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --format needs a value\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "date",
+   "--from",
+   "2020-02-30"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --from '2020-02-30': day is out of range for the month\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "date",
+   "--to",
+   "12/31/2026"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --to '12/31/2026': expected YYYY-MM-DD\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "date",
+   "--from",
+   "0000-01-01"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --from '0000-01-01': year must be 1 to 9999\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "date",
+   "--from",
+   "2020-13-01"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --from '2020-13-01': month must be 01 to 12\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "date",
+   "--from",
+   "2026-01-02",
+   "--to",
+   "2026-01-01"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --from 2026-01-02 is after --to 2026-01-01\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "person",
+   "--from",
+   "2010-01-01"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --from 2010-01-01 is after --to 2005-12-31\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "people",
+   "--to",
+   "1949-12-31"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --from 1950-01-01 is after --to 1949-12-31\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "email",
+   "--from",
+   "2020-01-01"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --from and --to apply only to date, person and people\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "email",
+   "--json=yes"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --json takes no value\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "--count",
+   "x"
+  ],
+  "stdout": "",
+  "stderr": "testdata: --count must be a whole number, got 'x'\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "--seed",
+   "1"
+  ],
+  "stdout": "",
+  "stderr": "testdata: missing kind\nRun 'testdata --help' for usage.\n",
+  "code": 2
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "0"
+  ],
+  "stdout": "first_name: Ian\nlast_name: Smith\nfull_name: Ian Smith\nemail: ian.smith@example.org\nphone: (547) 555-0190\nstreet: 4821 Union Cir\ncity: Elmport\nstate: DE\npostal_code: 07934\nbirth_date: 1957-05-27\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name,last_name,full_name,email,phone,street,city,state,postal_code,birth_date\nIan,Smith,Ian Smith,ian.smith@example.org,(547) 555-0190,4821 Union Cir,Elmport,DE,07934,1957-05-27\nAva,Cooper,Ava Cooper,acooper@example.com,(492) 555-0184,6730 North Ct,Glenport,PA,72681,1968-04-30\nYusuf,Nelson,Yusuf Nelson,yusuf_nelson79@example.org,(689) 555-0167,1382 Sunrise Ter,Millport,AL,67593,1957-08-24\nAria,Patel,Aria Patel,aria_patel91@example.org,(745) 555-0114,2811 Hawthorn Blvd,Sunhaven,IN,93160,1982-02-22\nAlice,Gomez,Alice Gomez,alice.gomez@example.com,(869) 555-0175,4050 Aspen Pkwy,Elmvale,NM,68391,1994-08-01\nDeborah,Cruz,Deborah Cruz,deborah.cruz469@example.org,(351) 555-0193,1468 Meadow Ln,Cleardale,WA,26830,1967-10-23\nAlice,Stewart,Alice Stewart,alice_stewart7@example.com,(893) 555-0175,4045 Cedar Cir,Fairhaven,NC,98889,1989-06-27\nRuby,Roberts,Ruby Roberts,ruby.roberts@example.org,(778) 555-0143,60 Market St,Golddale,HI,25427,1968-07-04\nGabriel,Collins,Gabriel Collins,gabriel.collins749@example.org,(382) 555-0197,438 Front Pl,Goldport,ME,27575,1969-05-08\nBrandon,Walker,Brandon Walker,brandon.walker@example.net,(474) 555-0193,507 Maple Dr,Hazelbrook,IA,08306,1989-06-18\nJavier,Sullivan,Javier Sullivan,javier.sullivan@example.org,(586) 555-0155,4198 Lincoln St,Pinewood,AR,66494,1957-06-13\nGrace,Jones,Grace Jones,grace.jones@example.org,(393) 555-0174,4669 Brook Blvd,Greenton,RI,40168,1959-04-04\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Ian\", \"last_name\": \"Smith\", \"full_name\": \"Ian Smith\", \"email\": \"ian.smith@example.org\", \"phone\": \"(547) 555-0190\", \"street\": \"4821 Union Cir\", \"city\": \"Elmport\", \"state\": \"DE\", \"postal_code\": \"07934\", \"birth_date\": \"1957-05-27\"},\n  {\"first_name\": \"Ava\", \"last_name\": \"Cooper\", \"full_name\": \"Ava Cooper\", \"email\": \"acooper@example.com\", \"phone\": \"(492) 555-0184\", \"street\": \"6730 North Ct\", \"city\": \"Glenport\", \"state\": \"PA\", \"postal_code\": \"72681\", \"birth_date\": \"1968-04-30\"},\n  {\"first_name\": \"Yusuf\", \"last_name\": \"Nelson\", \"full_name\": \"Yusuf Nelson\", \"email\": \"yusuf_nelson79@example.org\", \"phone\": \"(689) 555-0167\", \"street\": \"1382 Sunrise Ter\", \"city\": \"Millport\", \"state\": \"AL\", \"postal_code\": \"67593\", \"birth_date\": \"1957-08-24\"},\n  {\"first_name\": \"Aria\", \"last_name\": \"Patel\", \"full_name\": \"Aria Patel\", \"email\": \"aria_patel91@example.org\", \"phone\": \"(745) 555-0114\", \"street\": \"2811 Hawthorn Blvd\", \"city\": \"Sunhaven\", \"state\": \"IN\", \"postal_code\": \"93160\", \"birth_date\": \"1982-02-22\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "3"
+  ],
+  "stdout": "first_name: Naomi\nlast_name: Nakamura\nfull_name: Naomi Nakamura\nemail: naomi.nakamura874@example.com\nphone: (335) 555-0172\nstreet: 5504 School Ct\ncity: Brightwood\nstate: SC\npostal_code: 83082\nbirth_date: 1977-12-21\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name,last_name,full_name,email,phone,street,city,state,postal_code,birth_date\nNaomi,Nakamura,Naomi Nakamura,naomi.nakamura874@example.com,(335) 555-0172,5504 School Ct,Brightwood,SC,83082,1977-12-21\nBenjamin,Shah,Benjamin Shah,benjamin.shah@example.org,(277) 555-0118,3928 Quarry Ave,Lakehill,ME,17158,1971-05-24\nDeborah,Rivera,Deborah Rivera,deborah_rivera81@example.com,(279) 555-0106,1593 Poplar Way,Elmford,RI,25090,1965-02-19\nMarcus,Morgan,Marcus Morgan,marcus_morgan68@example.org,(358) 555-0126,2008 Railroad Pl,Copperland,CO,37598,1953-10-14\nAiden,Chen,Aiden Chen,aiden.chen99@example.net,(703) 555-0175,9377 Meadow Dr,Clearport,MS,47584,1954-05-01\nAlan,Gray,Alan Gray,alan_gray91@example.org,(622) 555-0138,8818 Bridge Cir,Cedarfield,MN,47108,1974-08-19\nLucy,Reyes,Lucy Reyes,lucy.reyes@example.org,(694) 555-0122,1988 Cedar Ter,Millford,PA,43163,1983-09-25\nPriya,Stewart,Priya Stewart,priya.stewart@example.com,(687) 555-0176,2150 Robin Ln,Brightton,RI,69334,1987-02-05\nKai,Lewis,Kai Lewis,kai_lewis93@example.net,(802) 555-0133,3374 East Dr,Rockvale,VT,01190,1969-05-13\nAbigail,Turner,Abigail Turner,abigail_turner65@example.net,(494) 555-0196,6644 Spring Pkwy,Mapleview,IL,34959,1965-10-21\nMei,Kowalski,Mei Kowalski,mei.kowalski@example.org,(760) 555-0159,842 Summit Dr,Graniteton,AZ,89455,2005-10-25\nHarper,Bennett,Harper Bennett,harper_bennett89@example.com,(527) 555-0172,2698 Harbor Pl,Fernland,WY,65580,1976-02-23\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Naomi\", \"last_name\": \"Nakamura\", \"full_name\": \"Naomi Nakamura\", \"email\": \"naomi.nakamura874@example.com\", \"phone\": \"(335) 555-0172\", \"street\": \"5504 School Ct\", \"city\": \"Brightwood\", \"state\": \"SC\", \"postal_code\": \"83082\", \"birth_date\": \"1977-12-21\"},\n  {\"first_name\": \"Benjamin\", \"last_name\": \"Shah\", \"full_name\": \"Benjamin Shah\", \"email\": \"benjamin.shah@example.org\", \"phone\": \"(277) 555-0118\", \"street\": \"3928 Quarry Ave\", \"city\": \"Lakehill\", \"state\": \"ME\", \"postal_code\": \"17158\", \"birth_date\": \"1971-05-24\"},\n  {\"first_name\": \"Deborah\", \"last_name\": \"Rivera\", \"full_name\": \"Deborah Rivera\", \"email\": \"deborah_rivera81@example.com\", \"phone\": \"(279) 555-0106\", \"street\": \"1593 Poplar Way\", \"city\": \"Elmford\", \"state\": \"RI\", \"postal_code\": \"25090\", \"birth_date\": \"1965-02-19\"},\n  {\"first_name\": \"Marcus\", \"last_name\": \"Morgan\", \"full_name\": \"Marcus Morgan\", \"email\": \"marcus_morgan68@example.org\", \"phone\": \"(358) 555-0126\", \"street\": \"2008 Railroad Pl\", \"city\": \"Copperland\", \"state\": \"CO\", \"postal_code\": \"37598\", \"birth_date\": \"1953-10-14\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "first_name: Malik\nlast_name: Williams\nfull_name: Malik Williams\nemail: malik.williams@example.com\nphone: (608) 555-0169\nstreet: 7827 Elm St\ncity: Fairport\nstate: NV\npostal_code: 91796\nbirth_date: 1985-09-27\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name,last_name,full_name,email,phone,street,city,state,postal_code,birth_date\nMalik,Williams,Malik Williams,malik.williams@example.com,(608) 555-0169,7827 Elm St,Fairport,NV,91796,1985-09-27\nAlicia,Stewart,Alicia Stewart,alicia.stewart81@example.com,(248) 555-0137,1244 Juniper Way,Elmport,GA,64340,1971-02-04\nEleanor,Evans,Eleanor Evans,eevans@example.org,(528) 555-0100,2523 Highland Cir,Roseford,PA,83593,1985-11-30\nBenjamin,Turner,Benjamin Turner,benjamin.turner132@example.net,(681) 555-0194,147 Park Way,Granitemont,NY,75997,1977-12-30\nVictor,Gomez,Victor Gomez,victor.gomez@example.org,(478) 555-0170,4510 Magnolia Cir,Oakridge,MN,62828,1967-09-30\nIvy,Cooper,Ivy Cooper,ivy.cooper@example.org,(581) 555-0194,8814 Hill Dr,Eagleridge,CO,66669,1981-06-04\nEric,Hernandez,Eric Hernandez,eric.hernandez@example.net,(207) 555-0159,5327 Sparrow Pkwy,Mapleford,ID,63144,2004-02-20\nJordan,Jenkins,Jordan Jenkins,jjenkins@example.org,(722) 555-0180,2562 Garden Ct,Millhaven,OH,94017,1982-12-20\nDeborah,Kelly,Deborah Kelly,deborah.kelly725@example.com,(434) 555-0173,8047 Summit Pkwy,Clearwood,HI,52127,1988-06-28\nOmar,Allen,Omar Allen,omar.allen896@example.org,(524) 555-0161,7322 Church Pkwy,Silverwood,MA,78799,1984-04-11\nJoanna,Jackson,Joanna Jackson,joanna_jackson4@example.com,(546) 555-0170,4852 Hickory Pkwy,Westhill,SC,98870,1957-05-21\nAiden,Garcia,Aiden Garcia,aiden.garcia@example.net,(751) 555-0194,7931 Lincoln Way,Graniteville,NC,66952,1974-01-11\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "person",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Malik\", \"last_name\": \"Williams\", \"full_name\": \"Malik Williams\", \"email\": \"malik.williams@example.com\", \"phone\": \"(608) 555-0169\", \"street\": \"7827 Elm St\", \"city\": \"Fairport\", \"state\": \"NV\", \"postal_code\": \"91796\", \"birth_date\": \"1985-09-27\"},\n  {\"first_name\": \"Alicia\", \"last_name\": \"Stewart\", \"full_name\": \"Alicia Stewart\", \"email\": \"alicia.stewart81@example.com\", \"phone\": \"(248) 555-0137\", \"street\": \"1244 Juniper Way\", \"city\": \"Elmport\", \"state\": \"GA\", \"postal_code\": \"64340\", \"birth_date\": \"1971-02-04\"},\n  {\"first_name\": \"Eleanor\", \"last_name\": \"Evans\", \"full_name\": \"Eleanor Evans\", \"email\": \"eevans@example.org\", \"phone\": \"(528) 555-0100\", \"street\": \"2523 Highland Cir\", \"city\": \"Roseford\", \"state\": \"PA\", \"postal_code\": \"83593\", \"birth_date\": \"1985-11-30\"},\n  {\"first_name\": \"Benjamin\", \"last_name\": \"Turner\", \"full_name\": \"Benjamin Turner\", \"email\": \"benjamin.turner132@example.net\", \"phone\": \"(681) 555-0194\", \"street\": \"147 Park Way\", \"city\": \"Granitemont\", \"state\": \"NY\", \"postal_code\": \"75997\", \"birth_date\": \"1977-12-30\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "0"
+  ],
+  "stdout": "first_name: Ian\nlast_name: Smith\nfull_name: Ian Smith\nemail: ian.smith@example.org\nphone: (547) 555-0190\nstreet: 4821 Union Cir\ncity: Elmport\nstate: DE\npostal_code: 07934\nbirth_date: 1957-05-27\n\nfirst_name: Ava\nlast_name: Cooper\nfull_name: Ava Cooper\nemail: acooper@example.com\nphone: (492) 555-0184\nstreet: 6730 North Ct\ncity: Glenport\nstate: PA\npostal_code: 72681\nbirth_date: 1968-04-30\n\nfirst_name: Yusuf\nlast_name: Nelson\nfull_name: Yusuf Nelson\nemail: yusuf_nelson79@example.org\nphone: (689) 555-0167\nstreet: 1382 Sunrise Ter\ncity: Millport\nstate: AL\npostal_code: 67593\nbirth_date: 1957-08-24\n\nfirst_name: Aria\nlast_name: Patel\nfull_name: Aria Patel\nemail: aria_patel91@example.org\nphone: (745) 555-0114\nstreet: 2811 Hawthorn Blvd\ncity: Sunhaven\nstate: IN\npostal_code: 93160\nbirth_date: 1982-02-22\n\nfirst_name: Alice\nlast_name: Gomez\nfull_name: Alice Gomez\nemail: alice.gomez@example.com\nphone: (869) 555-0175\nstreet: 4050 Aspen Pkwy\ncity: Elmvale\nstate: NM\npostal_code: 68391\nbirth_date: 1994-08-01\n\nfirst_name: Deborah\nlast_name: Cruz\nfull_name: Deborah Cruz\nemail: deborah.cruz469@example.org\nphone: (351) 555-0193\nstreet: 1468 Meadow Ln\ncity: Cleardale\nstate: WA\npostal_code: 26830\nbirth_date: 1967-10-23\n\nfirst_name: Alice\nlast_name: Stewart\nfull_name: Alice Stewart\nemail: alice_stewart7@example.com\nphone: (893) 555-0175\nstreet: 4045 Cedar Cir\ncity: Fairhaven\nstate: NC\npostal_code: 98889\nbirth_date: 1989-06-27\n\nfirst_name: Ruby\nlast_name: Roberts\nfull_name: Ruby Roberts\nemail: ruby.roberts@example.org\nphone: (778) 555-0143\nstreet: 60 Market St\ncity: Golddale\nstate: HI\npostal_code: 25427\nbirth_date: 1968-07-04\n\nfirst_name: Gabriel\nlast_name: Collins\nfull_name: Gabriel Collins\nemail: gabriel.collins749@example.org\nphone: (382) 555-0197\nstreet: 438 Front Pl\ncity: Goldport\nstate: ME\npostal_code: 27575\nbirth_date: 1969-05-08\n\nfirst_name: Brandon\nlast_name: Walker\nfull_name: Brandon Walker\nemail: brandon.walker@example.net\nphone: (474) 555-0193\nstreet: 507 Maple Dr\ncity: Hazelbrook\nstate: IA\npostal_code: 08306\nbirth_date: 1989-06-18\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name,last_name,full_name,email,phone,street,city,state,postal_code,birth_date\nIan,Smith,Ian Smith,ian.smith@example.org,(547) 555-0190,4821 Union Cir,Elmport,DE,07934,1957-05-27\nAva,Cooper,Ava Cooper,acooper@example.com,(492) 555-0184,6730 North Ct,Glenport,PA,72681,1968-04-30\nYusuf,Nelson,Yusuf Nelson,yusuf_nelson79@example.org,(689) 555-0167,1382 Sunrise Ter,Millport,AL,67593,1957-08-24\nAria,Patel,Aria Patel,aria_patel91@example.org,(745) 555-0114,2811 Hawthorn Blvd,Sunhaven,IN,93160,1982-02-22\nAlice,Gomez,Alice Gomez,alice.gomez@example.com,(869) 555-0175,4050 Aspen Pkwy,Elmvale,NM,68391,1994-08-01\nDeborah,Cruz,Deborah Cruz,deborah.cruz469@example.org,(351) 555-0193,1468 Meadow Ln,Cleardale,WA,26830,1967-10-23\nAlice,Stewart,Alice Stewart,alice_stewart7@example.com,(893) 555-0175,4045 Cedar Cir,Fairhaven,NC,98889,1989-06-27\nRuby,Roberts,Ruby Roberts,ruby.roberts@example.org,(778) 555-0143,60 Market St,Golddale,HI,25427,1968-07-04\nGabriel,Collins,Gabriel Collins,gabriel.collins749@example.org,(382) 555-0197,438 Front Pl,Goldport,ME,27575,1969-05-08\nBrandon,Walker,Brandon Walker,brandon.walker@example.net,(474) 555-0193,507 Maple Dr,Hazelbrook,IA,08306,1989-06-18\nJavier,Sullivan,Javier Sullivan,javier.sullivan@example.org,(586) 555-0155,4198 Lincoln St,Pinewood,AR,66494,1957-06-13\nGrace,Jones,Grace Jones,grace.jones@example.org,(393) 555-0174,4669 Brook Blvd,Greenton,RI,40168,1959-04-04\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Ian\", \"last_name\": \"Smith\", \"full_name\": \"Ian Smith\", \"email\": \"ian.smith@example.org\", \"phone\": \"(547) 555-0190\", \"street\": \"4821 Union Cir\", \"city\": \"Elmport\", \"state\": \"DE\", \"postal_code\": \"07934\", \"birth_date\": \"1957-05-27\"},\n  {\"first_name\": \"Ava\", \"last_name\": \"Cooper\", \"full_name\": \"Ava Cooper\", \"email\": \"acooper@example.com\", \"phone\": \"(492) 555-0184\", \"street\": \"6730 North Ct\", \"city\": \"Glenport\", \"state\": \"PA\", \"postal_code\": \"72681\", \"birth_date\": \"1968-04-30\"},\n  {\"first_name\": \"Yusuf\", \"last_name\": \"Nelson\", \"full_name\": \"Yusuf Nelson\", \"email\": \"yusuf_nelson79@example.org\", \"phone\": \"(689) 555-0167\", \"street\": \"1382 Sunrise Ter\", \"city\": \"Millport\", \"state\": \"AL\", \"postal_code\": \"67593\", \"birth_date\": \"1957-08-24\"},\n  {\"first_name\": \"Aria\", \"last_name\": \"Patel\", \"full_name\": \"Aria Patel\", \"email\": \"aria_patel91@example.org\", \"phone\": \"(745) 555-0114\", \"street\": \"2811 Hawthorn Blvd\", \"city\": \"Sunhaven\", \"state\": \"IN\", \"postal_code\": \"93160\", \"birth_date\": \"1982-02-22\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "3"
+  ],
+  "stdout": "first_name: Naomi\nlast_name: Nakamura\nfull_name: Naomi Nakamura\nemail: naomi.nakamura874@example.com\nphone: (335) 555-0172\nstreet: 5504 School Ct\ncity: Brightwood\nstate: SC\npostal_code: 83082\nbirth_date: 1977-12-21\n\nfirst_name: Benjamin\nlast_name: Shah\nfull_name: Benjamin Shah\nemail: benjamin.shah@example.org\nphone: (277) 555-0118\nstreet: 3928 Quarry Ave\ncity: Lakehill\nstate: ME\npostal_code: 17158\nbirth_date: 1971-05-24\n\nfirst_name: Deborah\nlast_name: Rivera\nfull_name: Deborah Rivera\nemail: deborah_rivera81@example.com\nphone: (279) 555-0106\nstreet: 1593 Poplar Way\ncity: Elmford\nstate: RI\npostal_code: 25090\nbirth_date: 1965-02-19\n\nfirst_name: Marcus\nlast_name: Morgan\nfull_name: Marcus Morgan\nemail: marcus_morgan68@example.org\nphone: (358) 555-0126\nstreet: 2008 Railroad Pl\ncity: Copperland\nstate: CO\npostal_code: 37598\nbirth_date: 1953-10-14\n\nfirst_name: Aiden\nlast_name: Chen\nfull_name: Aiden Chen\nemail: aiden.chen99@example.net\nphone: (703) 555-0175\nstreet: 9377 Meadow Dr\ncity: Clearport\nstate: MS\npostal_code: 47584\nbirth_date: 1954-05-01\n\nfirst_name: Alan\nlast_name: Gray\nfull_name: Alan Gray\nemail: alan_gray91@example.org\nphone: (622) 555-0138\nstreet: 8818 Bridge Cir\ncity: Cedarfield\nstate: MN\npostal_code: 47108\nbirth_date: 1974-08-19\n\nfirst_name: Lucy\nlast_name: Reyes\nfull_name: Lucy Reyes\nemail: lucy.reyes@example.org\nphone: (694) 555-0122\nstreet: 1988 Cedar Ter\ncity: Millford\nstate: PA\npostal_code: 43163\nbirth_date: 1983-09-25\n\nfirst_name: Priya\nlast_name: Stewart\nfull_name: Priya Stewart\nemail: priya.stewart@example.com\nphone: (687) 555-0176\nstreet: 2150 Robin Ln\ncity: Brightton\nstate: RI\npostal_code: 69334\nbirth_date: 1987-02-05\n\nfirst_name: Kai\nlast_name: Lewis\nfull_name: Kai Lewis\nemail: kai_lewis93@example.net\nphone: (802) 555-0133\nstreet: 3374 East Dr\ncity: Rockvale\nstate: VT\npostal_code: 01190\nbirth_date: 1969-05-13\n\nfirst_name: Abigail\nlast_name: Turner\nfull_name: Abigail Turner\nemail: abigail_turner65@example.net\nphone: (494) 555-0196\nstreet: 6644 Spring Pkwy\ncity: Mapleview\nstate: IL\npostal_code: 34959\nbirth_date: 1965-10-21\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name,last_name,full_name,email,phone,street,city,state,postal_code,birth_date\nNaomi,Nakamura,Naomi Nakamura,naomi.nakamura874@example.com,(335) 555-0172,5504 School Ct,Brightwood,SC,83082,1977-12-21\nBenjamin,Shah,Benjamin Shah,benjamin.shah@example.org,(277) 555-0118,3928 Quarry Ave,Lakehill,ME,17158,1971-05-24\nDeborah,Rivera,Deborah Rivera,deborah_rivera81@example.com,(279) 555-0106,1593 Poplar Way,Elmford,RI,25090,1965-02-19\nMarcus,Morgan,Marcus Morgan,marcus_morgan68@example.org,(358) 555-0126,2008 Railroad Pl,Copperland,CO,37598,1953-10-14\nAiden,Chen,Aiden Chen,aiden.chen99@example.net,(703) 555-0175,9377 Meadow Dr,Clearport,MS,47584,1954-05-01\nAlan,Gray,Alan Gray,alan_gray91@example.org,(622) 555-0138,8818 Bridge Cir,Cedarfield,MN,47108,1974-08-19\nLucy,Reyes,Lucy Reyes,lucy.reyes@example.org,(694) 555-0122,1988 Cedar Ter,Millford,PA,43163,1983-09-25\nPriya,Stewart,Priya Stewart,priya.stewart@example.com,(687) 555-0176,2150 Robin Ln,Brightton,RI,69334,1987-02-05\nKai,Lewis,Kai Lewis,kai_lewis93@example.net,(802) 555-0133,3374 East Dr,Rockvale,VT,01190,1969-05-13\nAbigail,Turner,Abigail Turner,abigail_turner65@example.net,(494) 555-0196,6644 Spring Pkwy,Mapleview,IL,34959,1965-10-21\nMei,Kowalski,Mei Kowalski,mei.kowalski@example.org,(760) 555-0159,842 Summit Dr,Graniteton,AZ,89455,2005-10-25\nHarper,Bennett,Harper Bennett,harper_bennett89@example.com,(527) 555-0172,2698 Harbor Pl,Fernland,WY,65580,1976-02-23\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Naomi\", \"last_name\": \"Nakamura\", \"full_name\": \"Naomi Nakamura\", \"email\": \"naomi.nakamura874@example.com\", \"phone\": \"(335) 555-0172\", \"street\": \"5504 School Ct\", \"city\": \"Brightwood\", \"state\": \"SC\", \"postal_code\": \"83082\", \"birth_date\": \"1977-12-21\"},\n  {\"first_name\": \"Benjamin\", \"last_name\": \"Shah\", \"full_name\": \"Benjamin Shah\", \"email\": \"benjamin.shah@example.org\", \"phone\": \"(277) 555-0118\", \"street\": \"3928 Quarry Ave\", \"city\": \"Lakehill\", \"state\": \"ME\", \"postal_code\": \"17158\", \"birth_date\": \"1971-05-24\"},\n  {\"first_name\": \"Deborah\", \"last_name\": \"Rivera\", \"full_name\": \"Deborah Rivera\", \"email\": \"deborah_rivera81@example.com\", \"phone\": \"(279) 555-0106\", \"street\": \"1593 Poplar Way\", \"city\": \"Elmford\", \"state\": \"RI\", \"postal_code\": \"25090\", \"birth_date\": \"1965-02-19\"},\n  {\"first_name\": \"Marcus\", \"last_name\": \"Morgan\", \"full_name\": \"Marcus Morgan\", \"email\": \"marcus_morgan68@example.org\", \"phone\": \"(358) 555-0126\", \"street\": \"2008 Railroad Pl\", \"city\": \"Copperland\", \"state\": \"CO\", \"postal_code\": \"37598\", \"birth_date\": \"1953-10-14\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "first_name: Malik\nlast_name: Williams\nfull_name: Malik Williams\nemail: malik.williams@example.com\nphone: (608) 555-0169\nstreet: 7827 Elm St\ncity: Fairport\nstate: NV\npostal_code: 91796\nbirth_date: 1985-09-27\n\nfirst_name: Alicia\nlast_name: Stewart\nfull_name: Alicia Stewart\nemail: alicia.stewart81@example.com\nphone: (248) 555-0137\nstreet: 1244 Juniper Way\ncity: Elmport\nstate: GA\npostal_code: 64340\nbirth_date: 1971-02-04\n\nfirst_name: Eleanor\nlast_name: Evans\nfull_name: Eleanor Evans\nemail: eevans@example.org\nphone: (528) 555-0100\nstreet: 2523 Highland Cir\ncity: Roseford\nstate: PA\npostal_code: 83593\nbirth_date: 1985-11-30\n\nfirst_name: Benjamin\nlast_name: Turner\nfull_name: Benjamin Turner\nemail: benjamin.turner132@example.net\nphone: (681) 555-0194\nstreet: 147 Park Way\ncity: Granitemont\nstate: NY\npostal_code: 75997\nbirth_date: 1977-12-30\n\nfirst_name: Victor\nlast_name: Gomez\nfull_name: Victor Gomez\nemail: victor.gomez@example.org\nphone: (478) 555-0170\nstreet: 4510 Magnolia Cir\ncity: Oakridge\nstate: MN\npostal_code: 62828\nbirth_date: 1967-09-30\n\nfirst_name: Ivy\nlast_name: Cooper\nfull_name: Ivy Cooper\nemail: ivy.cooper@example.org\nphone: (581) 555-0194\nstreet: 8814 Hill Dr\ncity: Eagleridge\nstate: CO\npostal_code: 66669\nbirth_date: 1981-06-04\n\nfirst_name: Eric\nlast_name: Hernandez\nfull_name: Eric Hernandez\nemail: eric.hernandez@example.net\nphone: (207) 555-0159\nstreet: 5327 Sparrow Pkwy\ncity: Mapleford\nstate: ID\npostal_code: 63144\nbirth_date: 2004-02-20\n\nfirst_name: Jordan\nlast_name: Jenkins\nfull_name: Jordan Jenkins\nemail: jjenkins@example.org\nphone: (722) 555-0180\nstreet: 2562 Garden Ct\ncity: Millhaven\nstate: OH\npostal_code: 94017\nbirth_date: 1982-12-20\n\nfirst_name: Deborah\nlast_name: Kelly\nfull_name: Deborah Kelly\nemail: deborah.kelly725@example.com\nphone: (434) 555-0173\nstreet: 8047 Summit Pkwy\ncity: Clearwood\nstate: HI\npostal_code: 52127\nbirth_date: 1988-06-28\n\nfirst_name: Omar\nlast_name: Allen\nfull_name: Omar Allen\nemail: omar.allen896@example.org\nphone: (524) 555-0161\nstreet: 7322 Church Pkwy\ncity: Silverwood\nstate: MA\npostal_code: 78799\nbirth_date: 1984-04-11\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name,last_name,full_name,email,phone,street,city,state,postal_code,birth_date\nMalik,Williams,Malik Williams,malik.williams@example.com,(608) 555-0169,7827 Elm St,Fairport,NV,91796,1985-09-27\nAlicia,Stewart,Alicia Stewart,alicia.stewart81@example.com,(248) 555-0137,1244 Juniper Way,Elmport,GA,64340,1971-02-04\nEleanor,Evans,Eleanor Evans,eevans@example.org,(528) 555-0100,2523 Highland Cir,Roseford,PA,83593,1985-11-30\nBenjamin,Turner,Benjamin Turner,benjamin.turner132@example.net,(681) 555-0194,147 Park Way,Granitemont,NY,75997,1977-12-30\nVictor,Gomez,Victor Gomez,victor.gomez@example.org,(478) 555-0170,4510 Magnolia Cir,Oakridge,MN,62828,1967-09-30\nIvy,Cooper,Ivy Cooper,ivy.cooper@example.org,(581) 555-0194,8814 Hill Dr,Eagleridge,CO,66669,1981-06-04\nEric,Hernandez,Eric Hernandez,eric.hernandez@example.net,(207) 555-0159,5327 Sparrow Pkwy,Mapleford,ID,63144,2004-02-20\nJordan,Jenkins,Jordan Jenkins,jjenkins@example.org,(722) 555-0180,2562 Garden Ct,Millhaven,OH,94017,1982-12-20\nDeborah,Kelly,Deborah Kelly,deborah.kelly725@example.com,(434) 555-0173,8047 Summit Pkwy,Clearwood,HI,52127,1988-06-28\nOmar,Allen,Omar Allen,omar.allen896@example.org,(524) 555-0161,7322 Church Pkwy,Silverwood,MA,78799,1984-04-11\nJoanna,Jackson,Joanna Jackson,joanna_jackson4@example.com,(546) 555-0170,4852 Hickory Pkwy,Westhill,SC,98870,1957-05-21\nAiden,Garcia,Aiden Garcia,aiden.garcia@example.net,(751) 555-0194,7931 Lincoln Way,Graniteville,NC,66952,1974-01-11\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "people",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Malik\", \"last_name\": \"Williams\", \"full_name\": \"Malik Williams\", \"email\": \"malik.williams@example.com\", \"phone\": \"(608) 555-0169\", \"street\": \"7827 Elm St\", \"city\": \"Fairport\", \"state\": \"NV\", \"postal_code\": \"91796\", \"birth_date\": \"1985-09-27\"},\n  {\"first_name\": \"Alicia\", \"last_name\": \"Stewart\", \"full_name\": \"Alicia Stewart\", \"email\": \"alicia.stewart81@example.com\", \"phone\": \"(248) 555-0137\", \"street\": \"1244 Juniper Way\", \"city\": \"Elmport\", \"state\": \"GA\", \"postal_code\": \"64340\", \"birth_date\": \"1971-02-04\"},\n  {\"first_name\": \"Eleanor\", \"last_name\": \"Evans\", \"full_name\": \"Eleanor Evans\", \"email\": \"eevans@example.org\", \"phone\": \"(528) 555-0100\", \"street\": \"2523 Highland Cir\", \"city\": \"Roseford\", \"state\": \"PA\", \"postal_code\": \"83593\", \"birth_date\": \"1985-11-30\"},\n  {\"first_name\": \"Benjamin\", \"last_name\": \"Turner\", \"full_name\": \"Benjamin Turner\", \"email\": \"benjamin.turner132@example.net\", \"phone\": \"(681) 555-0194\", \"street\": \"147 Park Way\", \"city\": \"Granitemont\", \"state\": \"NY\", \"postal_code\": \"75997\", \"birth_date\": \"1977-12-30\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "first-name",
+   "--seed",
+   "0"
+  ],
+  "stdout": "Ian\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "first-name",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name\nIan\nJack\nLeo\nAiden\nJohn\nMei\nTyler\nBrandon\nIvy\nSofia\nAbigail\nFelix\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "first-name",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Ian\"},\n  {\"first_name\": \"Jack\"},\n  {\"first_name\": \"Leo\"},\n  {\"first_name\": \"Aiden\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "first-name",
+   "--seed",
+   "3"
+  ],
+  "stdout": "Naomi\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "first-name",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name\nNaomi\nLily\nAmelia\nFiona\nAlice\nIan\nKai\nJulia\nAdam\nEric\nJack\nStella\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "first-name",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Naomi\"},\n  {\"first_name\": \"Lily\"},\n  {\"first_name\": \"Amelia\"},\n  {\"first_name\": \"Fiona\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "first-name",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "Malik\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "first-name",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "first_name\nMalik\nLily\nDiana\nGabriel\nAmara\nGrace\nAva\nEmily\nAaron\nJasmine\nKaren\nAlicia\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "first-name",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"first_name\": \"Malik\"},\n  {\"first_name\": \"Lily\"},\n  {\"first_name\": \"Diana\"},\n  {\"first_name\": \"Gabriel\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "last-name",
+   "--seed",
+   "0"
+  ],
+  "stdout": "Ortiz\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "last-name",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "last_name\nOrtiz\nSmith\nRivera\nSanchez\nHernandez\nJohnson\nKhan\nWard\nRussell\nWright\nParker\nBaker\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "last-name",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"last_name\": \"Ortiz\"},\n  {\"last_name\": \"Smith\"},\n  {\"last_name\": \"Rivera\"},\n  {\"last_name\": \"Sanchez\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "last-name",
+   "--seed",
+   "3"
+  ],
+  "stdout": "Perez\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "last-name",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "last_name\nPerez\nNakamura\nMorgan\nJenkins\nThompson\nNakamura\nWhite\nGonzalez\nBaker\nAllen\nPeterson\nRussell\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "last-name",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"last_name\": \"Perez\"},\n  {\"last_name\": \"Nakamura\"},\n  {\"last_name\": \"Morgan\"},\n  {\"last_name\": \"Jenkins\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "last-name",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "Price\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "last-name",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "last_name\nPrice\nWilliams\nGupta\nMartin\nSullivan\nParker\nJenkins\nMendoza\nMurphy\nCooper\nRogers\nStewart\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "last-name",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"last_name\": \"Price\"},\n  {\"last_name\": \"Williams\"},\n  {\"last_name\": \"Gupta\"},\n  {\"last_name\": \"Martin\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "0"
+  ],
+  "stdout": "Ian Smith\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "name\nIan Smith\nLeo Sanchez\nJohn Johnson\nTyler Ward\nIvy Wright\nAbigail Baker\nAdrian Jackson\nAva Cooper\nEvelyn Nelson\nAngela Castillo\nElijah Jones\nBenjamin Flores\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"name\": \"Ian Smith\"},\n  {\"name\": \"Leo Sanchez\"},\n  {\"name\": \"John Johnson\"},\n  {\"name\": \"Tyler Ward\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "3"
+  ],
+  "stdout": "Naomi Nakamura\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "name\nNaomi Nakamura\nAmelia Jenkins\nAlice Nakamura\nKai Gonzalez\nAdam Allen\nJack Russell\nHarper Gomez\nHarper Allen\nJulia Williams\nAmara Martinez\nOlivia Cruz\nHannah Harris\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"name\": \"Naomi Nakamura\"},\n  {\"name\": \"Amelia Jenkins\"},\n  {\"name\": \"Alice Nakamura\"},\n  {\"name\": \"Kai Gonzalez\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "Malik Williams\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "name\nMalik Williams\nDiana Martin\nAmara Parker\nAva Mendoza\nAaron Cooper\nKaren Stewart\nMadison Cooper\nAlicia Stewart\nElijah Williams\nLayla Hayes\nNora Thomas\nAnthony Adams\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "name",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"name\": \"Malik Williams\"},\n  {\"name\": \"Diana Martin\"},\n  {\"name\": \"Amara Parker\"},\n  {\"name\": \"Ava Mendoza\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "0"
+  ],
+  "stdout": "ian.smith@example.org\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "email\nian.smith@example.org\njohn.johnson@example.net\niwright@example.org\nadrian.jackson346@example.net\njames.nelson646@example.org\nbenjamin.flores195@example.com\nthomas.peterson57@example.org\ncarlos.young177@example.org\niparker@example.com\npriya.flores@example.com\nleo_bennett47@example.com\njessica_sanchez37@example.com\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"email\": \"ian.smith@example.org\"},\n  {\"email\": \"john.johnson@example.net\"},\n  {\"email\": \"iwright@example.org\"},\n  {\"email\": \"adrian.jackson346@example.net\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "3"
+  ],
+  "stdout": "naomi.nakamura874@example.com\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "email\nnaomi.nakamura874@example.com\niwhite@example.org\neric.peterson@example.com\nmross@example.com\neclark@example.org\nalice.collins@example.org\nalan.ross774@example.net\namelia.gupta@example.com\nleo.campbell@example.net\nviolet.oconnor@example.com\nelijah.ward710@example.org\nnpark@example.net\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"email\": \"naomi.nakamura874@example.com\"},\n  {\"email\": \"iwhite@example.org\"},\n  {\"email\": \"eric.peterson@example.com\"},\n  {\"email\": \"mross@example.com\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "malik.williams@example.com\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "email\nmalik.williams@example.com\namara.parker@example.net\naaron.cooper203@example.org\njoseph.chen35@example.org\nlayla.hayes273@example.org\nbrandon_hall41@example.org\npriya.hill@example.net\nisabel_james45@example.net\nlsilva@example.org\njames.russell@example.com\nnina_lee58@example.net\njulian.ramirez@example.net\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "email",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"email\": \"malik.williams@example.com\"},\n  {\"email\": \"amara.parker@example.net\"},\n  {\"email\": \"aaron.cooper203@example.org\"},\n  {\"email\": \"joseph.chen35@example.org\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "phone",
+   "--seed",
+   "0"
+  ],
+  "stdout": "(535) 555-0100\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "phone",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "phone\n(535) 555-0100\n(279) 555-0144\n(547) 555-0190\n(713) 555-0140\n(299) 555-0190\n(401) 555-0126\n(483) 555-0131\n(417) 555-0107\n(925) 555-0102\n(492) 555-0184\n(479) 555-0181\n(818) 555-0160\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "phone",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"phone\": \"(535) 555-0100\"},\n  {\"phone\": \"(279) 555-0144\"},\n  {\"phone\": \"(547) 555-0190\"},\n  {\"phone\": \"(713) 555-0140\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "phone",
+   "--seed",
+   "3"
+  ],
+  "stdout": "(853) 555-0161\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "phone",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "phone\n(853) 555-0161\n(329) 555-0147\n(766) 555-0135\n(672) 555-0170\n(642) 555-0122\n(500) 555-0111\n(252) 555-0131\n(612) 555-0178\n(590) 555-0157\n(848) 555-0177\n(218) 555-0106\n(891) 555-0117\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "phone",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"phone\": \"(853) 555-0161\"},\n  {\"phone\": \"(329) 555-0147\"},\n  {\"phone\": \"(766) 555-0135\"},\n  {\"phone\": \"(672) 555-0170\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "phone",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "(206) 555-0181\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "phone",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "phone\n(206) 555-0181\n(753) 555-0128\n(608) 555-0169\n(417) 555-0100\n(600) 555-0103\n(833) 555-0127\n(845) 555-0109\n(687) 555-0181\n(959) 555-0183\n(997) 555-0148\n(537) 555-0147\n(694) 555-0120\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "phone",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"phone\": \"(206) 555-0181\"},\n  {\"phone\": \"(753) 555-0128\"},\n  {\"phone\": \"(608) 555-0169\"},\n  {\"phone\": \"(417) 555-0100\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "street",
+   "--seed",
+   "0"
+  ],
+  "stdout": "3401 Magnolia Pl\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "street",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "street\n3401 Magnolia Pl\n5669 Orchard Ct\n4821 Union Cir\n7059 Birch Pkwy\n307 Alder Dr\n7640 Railroad Rd\n6376 Front Blvd\n4399 Madison Ln\n9760 High Way\n8573 Hawthorn Pkwy\n8564 North St\n3022 Valley Pl\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "street",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"street\": \"3401 Magnolia Pl\"},\n  {\"street\": \"5669 Orchard Ct\"},\n  {\"street\": \"4821 Union Cir\"},\n  {\"street\": \"7059 Birch Pkwy\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "street",
+   "--seed",
+   "3"
+  ],
+  "stdout": "6616 Main Ter\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "street",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "street\n6616 Main Ter\n1932 River Pl\n805 South Rd\n9772 West Blvd\n1046 Valley Ln\n3553 South Ave\n8328 Lake Rd\n3928 Quarry Ave\n7047 Lake Ln\n9525 Sunrise Way\n394 Cypress Ter\n5427 East Rd\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "street",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"street\": \"6616 Main Ter\"},\n  {\"street\": \"1932 River Pl\"},\n  {\"street\": \"805 South Rd\"},\n  {\"street\": \"9772 West Blvd\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "street",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "15 Heron Ter\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "street",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "street\n15 Heron Ter\n4189 Magnolia Ave\n7827 Elm St\n5617 Laurel Pl\n6080 Liberty Pl\n6149 Hickory Pl\n8244 Washington Ave\n1244 Juniper Way\n4786 Oak Ave\n1229 Garden St\n4110 West Pkwy\n3209 Forest Dr\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "street",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"street\": \"15 Heron Ter\"},\n  {\"street\": \"4189 Magnolia Ave\"},\n  {\"street\": \"7827 Elm St\"},\n  {\"street\": \"5617 Laurel Pl\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--seed",
+   "0"
+  ],
+  "stdout": "Lakehaven\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "city\nLakehaven\nCedarvale\nCopperridge\nIronvale\nWolfhurst\nMillhurst\nOakwood\nWolfton\nSilverhurst\nGreenvale\nRockview\nMillvale\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"city\": \"Lakehaven\"},\n  {\"city\": \"Cedarvale\"},\n  {\"city\": \"Copperridge\"},\n  {\"city\": \"Ironvale\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--seed",
+   "3"
+  ],
+  "stdout": "Greenport\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "city\nGreenport\nEaglewood\nPineland\nSilverhurst\nGreenfield\nBrightwood\nPineford\nLakeridge\nSilverhill\nWestview\nRedhurst\nFairdale\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"city\": \"Greenport\"},\n  {\"city\": \"Eaglewood\"},\n  {\"city\": \"Pineland\"},\n  {\"city\": \"Silverhurst\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "Millport\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "city\nMillport\nSilvermont\nSpringport\nRockbrook\nFairland\nWillowwood\nRockview\nFernhill\nElmford\nWestbrook\nRoseford\nRedvale\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "city",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"city\": \"Millport\"},\n  {\"city\": \"Silvermont\"},\n  {\"city\": \"Springport\"},\n  {\"city\": \"Rockbrook\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "state",
+   "--seed",
+   "0"
+  ],
+  "stdout": "VA\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "state",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "state\nVA\nID\nTX\nME\nNM\nMS\nMT\nUT\nNY\nAZ\nMI\nDE\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "state",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"state\": \"VA\"},\n  {\"state\": \"ID\"},\n  {\"state\": \"TX\"},\n  {\"state\": \"ME\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "state",
+   "--seed",
+   "3"
+  ],
+  "stdout": "MA\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "state",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "state\nMA\nOK\nMS\nUT\nRI\nMI\nTN\nDE\nDC\nCT\nFL\nCT\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "state",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"state\": \"MA\"},\n  {\"state\": \"OK\"},\n  {\"state\": \"MS\"},\n  {\"state\": \"UT\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "state",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "MT\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "state",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "state\nMT\nWV\nAL\nNC\nNH\nIL\nNY\nCA\nNJ\nTN\nIL\nNV\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "state",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"state\": \"MT\"},\n  {\"state\": \"WV\"},\n  {\"state\": \"AL\"},\n  {\"state\": \"NC\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "postal-code",
+   "--seed",
+   "0"
+  ],
+  "stdout": "67136\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "postal-code",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "postal_code\n67136\n71501\n55630\n70095\n92048\n03941\n08314\n96341\n80950\n88091\n65102\n40977\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "postal-code",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"postal_code\": \"67136\"},\n  {\"postal_code\": \"71501\"},\n  {\"postal_code\": \"55630\"},\n  {\"postal_code\": \"70095\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "postal-code",
+   "--seed",
+   "3"
+  ],
+  "stdout": "56554\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "postal-code",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "postal_code\n56554\n81862\n42030\n03848\n61017\n72286\n54973\n86371\n63893\n29873\n56851\n33212\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "postal-code",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"postal_code\": \"56554\"},\n  {\"postal_code\": \"81862\"},\n  {\"postal_code\": \"42030\"},\n  {\"postal_code\": \"03848\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "postal-code",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "23157\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "postal-code",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "postal_code\n23157\n47232\n17404\n76779\n73209\n08520\n07318\n36001\n60151\n42554\n43984\n06628\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "postal-code",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"postal_code\": \"23157\"},\n  {\"postal_code\": \"47232\"},\n  {\"postal_code\": \"17404\"},\n  {\"postal_code\": \"76779\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "address",
+   "--seed",
+   "0"
+  ],
+  "stdout": "3401 Magnolia Pl, Copperton, MS 08314\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "address",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "address\n\"3401 Magnolia Pl, Copperton, MS 08314\"\n\"9576 Sycamore Rd, Millhurst, MA 37032\"\n\"3630 Market Ter, Fernhaven, MI 65880\"\n\"4399 Madison Ln, Brightton, SD 09343\"\n\"7784 Cedar Pl, Fernbrook, IA 52268\"\n\"1382 Sunrise Ter, Millport, AL 67593\"\n\"8853 Market St, Copperview, AR 59696\"\n\"8957 Liberty Pkwy, Rockdale, WV 46204\"\n\"1366 Prairie Ct, Goldton, AR 59620\"\n\"9057 Bay Blvd, Silverport, KY 53621\"\n\"5565 Orchard Way, Ashdale, TX 12527\"\n\"4211 Jefferson Ct, Ironmont, OK 51376\"\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "address",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"address\": \"3401 Magnolia Pl, Copperton, MS 08314\"},\n  {\"address\": \"9576 Sycamore Rd, Millhurst, MA 37032\"},\n  {\"address\": \"3630 Market Ter, Fernhaven, MI 65880\"},\n  {\"address\": \"4399 Madison Ln, Brightton, SD 09343\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "address",
+   "--seed",
+   "3"
+  ],
+  "stdout": "6616 Main Ter, Clearhurst, MI 54973\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "address",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "address\n\"6616 Main Ter, Clearhurst, MI 54973\"\n\"5504 School Ct, Brightwood, SC 83082\"\n\"9680 Juniper Pkwy, Silvermont, CA 97319\"\n\"3928 Quarry Ave, Lakehill, ME 17158\"\n\"4052 Union Ter, Pinehill, MD 44280\"\n\"9270 Quarry Ln, Fernbrook, OK 83433\"\n\"5212 Meadow Ln, Sunton, KS 03599\"\n\"6819 Franklin Blvd, Wolfwood, GA 35216\"\n\"1902 High Way, Ironwood, AZ 22802\"\n\"1818 Market Cir, Fernmont, WY 33772\"\n\"6603 Church Cir, Stonehill, NV 43955\"\n\"2744 Valley Ct, Pineview, VT 74198\"\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "address",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"address\": \"6616 Main Ter, Clearhurst, MI 54973\"},\n  {\"address\": \"5504 School Ct, Brightwood, SC 83082\"},\n  {\"address\": \"9680 Juniper Pkwy, Silvermont, CA 97319\"},\n  {\"address\": \"3928 Quarry Ave, Lakehill, ME 17158\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "address",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "15 Heron Ter, Rockmont, IL 07318\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "address",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "address\n\"15 Heron Ter, Rockmont, IL 07318\"\n\"1538 Fox Blvd, Willowwood, NM 83460\"\n\"272 Harbor Blvd, Roseview, NM 87738\"\n\"1244 Juniper Way, Elmport, GA 64340\"\n\"9373 Front Way, Elmfield, OR 89501\"\n\"2523 Highland Cir, Roseford, PA 83593\"\n\"4664 Robin Way, Ironford, MT 09582\"\n\"2929 Aspen Dr, Silvervale, NC 96444\"\n\"5095 Sycamore Pl, Copperland, CO 72979\"\n\"6581 Hawthorn Way, Rosefield, VA 11716\"\n\"1319 Birch Cir, Deervale, NY 94632\"\n\"7191 Cedar Dr, Hazelford, AL 88090\"\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "address",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"address\": \"15 Heron Ter, Rockmont, IL 07318\"},\n  {\"address\": \"1538 Fox Blvd, Willowwood, NM 83460\"},\n  {\"address\": \"272 Harbor Blvd, Roseview, NM 87738\"},\n  {\"address\": \"1244 Juniper Way, Elmport, GA 64340\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "0"
+  ],
+  "stdout": "Compass Bakery\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "company\nCompass Bakery\nMeridian Design\n\"Ward, Russell & Wright\"\nBlue Health\nRidge Dynamics Group\n\"Nelson, Castillo & Hernandez\"\nNorthstar Freight Group\n\"Wright, Nelson & Peterson\"\nVertex Dynamics\nCrystal Ventures LLC\n\"Jenkins, Parker & Jones\"\nQuartz Freight Group\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"company\": \"Compass Bakery\"},\n  {\"company\": \"Meridian Design\"},\n  {\"company\": \"Ward, Russell & Wright\"},\n  {\"company\": \"Blue Health\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "3"
+  ],
+  "stdout": "Pebble Supply Corp.\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "company\nPebble Supply Corp.\nHarbor Media Partners\n\"Allen, Peterson & Russell\"\nCedar Labs\nBlue Foods Co.\nFern Analytics\nMeridian Energy Corp.\nHorizon Consulting\n\"Rivera, Gupta & Perez\"\n\"Collins, Campbell & Howard\"\nOrbit Labs\nQuartz Textiles Co.\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"company\": \"Pebble Supply Corp.\"},\n  {\"company\": \"Harbor Media Partners\"},\n  {\"company\": \"Allen, Peterson & Russell\"},\n  {\"company\": \"Cedar Labs\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "Williams, Gupta & Martin\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "company\n\"Williams, Gupta & Martin\"\n\"Parker, Jenkins & Mendoza\"\nRiver Consulting LLC\nSpruce Foods\nSpruce Bakery\n\"Hayes, Scott & Thomas\"\n\"Adams, Hall & Bennett\"\nLinden Analytics\nLumen Freight Partners\nCobalt Consulting\n\"Watson, Silva & Jenkins\"\n\"Hall, Russell & Hughes\"\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "company",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"company\": \"Williams, Gupta & Martin\"},\n  {\"company\": \"Parker, Jenkins & Mendoza\"},\n  {\"company\": \"River Consulting LLC\"},\n  {\"company\": \"Spruce Foods\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "0"
+  ],
+  "stdout": "2001-12-08\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "0",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "date\n2001-12-08\n2008-06-11\n2020-06-17\n2009-07-30\n2013-05-31\n2000-04-28\n2009-01-20\n2013-05-12\n2006-06-01\n2010-10-25\n2020-06-11\n2019-03-10\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "0",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"date\": \"2001-12-08\"},\n  {\"date\": \"2008-06-11\"},\n  {\"date\": \"2020-06-17\"},\n  {\"date\": \"2009-07-30\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "3"
+  ],
+  "stdout": "2011-12-10\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "3",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "date\n2011-12-10\n2009-03-15\n2026-09-04\n2018-03-04\n2019-01-03\n2015-11-17\n2014-06-24\n2019-05-03\n2009-12-21\n2023-04-14\n2004-10-12\n2022-11-10\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "3",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"date\": \"2011-12-10\"},\n  {\"date\": \"2009-03-15\"},\n  {\"date\": \"2026-09-04\"},\n  {\"date\": \"2018-03-04\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "demo"
+  ],
+  "stdout": "2011-06-20\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "demo",
+   "--count",
+   "12",
+   "--format",
+   "csv"
+  ],
+  "stdout": "date\n2011-06-20\n2010-03-22\n2026-01-23\n2014-07-22\n2015-12-06\n2017-10-29\n2007-10-08\n2004-11-25\n2018-08-02\n2004-01-17\n2018-06-08\n2000-12-07\n",
+  "stderr": "",
+  "code": 0
+ },
+ {
+  "args": [
+   "date",
+   "--seed",
+   "demo",
+   "--count",
+   "4",
+   "--json"
+  ],
+  "stdout": "[\n  {\"date\": \"2011-06-20\"},\n  {\"date\": \"2010-03-22\"},\n  {\"date\": \"2026-01-23\"},\n  {\"date\": \"2014-07-22\"}\n]\n",
+  "stderr": "",
+  "code": 0
+ }
+]
