@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+
+      - name: gofmt
+        run: |
+          unformatted=$(gofmt -l .)
+          if [ -n "$unformatted" ]; then
+            echo "gofmt needed on:"
+            echo "$unformatted"
+            exit 1
+          fi
+
+      # The go tool skips directories named testdata in ./..., so cmd/testdata is named
+      # explicitly. The CLI's logic and tests live in internal/cli, which ./... covers.
+      - name: Vet
+        run: go vet ./... ./cmd/testdata
+
+      - name: Test
+        run: go test -race ./... ./cmd/testdata
+
+      - name: Build
+        run: |
+          go build ./...
+          go build -o build/testdata ./cmd/testdata
+
+      - name: CLI smoke test
+        run: sh tools/smoke.sh build/testdata
