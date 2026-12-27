@@ -110,9 +110,10 @@ func TestBelowRejectsTheBiasedTail(t *testing.T) {
 
 func TestBadBoundsPanic(t *testing.T) {
 	for name, f := range map[string]func(){
-		"Below(0)":      func() { FromU64(1).Below(0) },
-		"Between(5, 4)": func() { FromU64(1).Between(5, 4) },
-		"Pick(empty)":   func() { FromU64(1).Pick(nil) },
+		"Below(0)":       func() { FromU64(1).Below(0) },
+		"Between(5, 4)":  func() { FromU64(1).Between(5, 4) },
+		"Pick(empty)":    func() { FromU64(1).Pick(nil) },
+		"Date(to, from)": func() { FromU64(1).Date(Date{2020, 1, 2}, Date{2020, 1, 1}) },
 	} {
 		func() {
 			defer func() {
